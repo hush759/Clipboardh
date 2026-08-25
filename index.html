@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" />
+  <title>Clipboardh</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <span class="logo">📋</span>
+        <div>
+          <h1>Clipboardh</h1>
+          <p class="tagline">Local clipboard history for laptop & phone</p>
+        </div>
+      </div>
+      <div class="actions">
+        <button type="button" id="btn-paste" class="btn primary" title="Read current clipboard">Paste in</button>
+        <button type="button" id="btn-clear" class="btn ghost" title="Clear all history">Clear</button>
+      </div>
+    </header>
+
+    <section class="composer card">
+      <label for="manual">Add text manually</label>
+      <textarea id="manual" rows="3" placeholder="Paste or type anything…"></textarea>
+      <div class="composer-row">
+        <button type="button" id="btn-add" class="btn primary">Save to history</button>
+        <span id="status" class="status"></span>
+      </div>
+    </section>
+
+    <section class="list-wrap">
+      <div class="list-head">
+        <h2>History</h2>
+        <input type="search" id="search" placeholder="Search history…" />
+      </div>
+      <ul id="list" class="list"></ul>
+      <p id="empty" class="empty">No items yet. Paste or type something above.</p>
+    </section>
+
+    <footer class="footer">
+      Stored only in this browser (localStorage). Nothing is uploaded.
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
